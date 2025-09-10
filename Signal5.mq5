@@ -88,7 +88,7 @@ void OnDeinit(const int reason)
 // Calcolo angolo in gradi tra due prezzi
 double GetAngleDeg(double fast, double slow, int bars)
 {
-   double rise = fast - slow;
+   double rise = (fast-slow) / _Point;
    double run = (double)bars;
    if(run == 0.0) return 0.0;
    double angleRad = atan(rise / run); // CORRETTO
