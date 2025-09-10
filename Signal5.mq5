@@ -172,7 +172,7 @@ int OnCalculate(const int rates_total,
 //      }
 // FINE sostituito
 
-else if(crossDown && rsiBear && adxOk && diBear && adxRising && angleOK && canSignal)
+else if(crossDown && rsiBear && adxOk && diBear && angleOK && canSignal)
 {
    PrintFormat("SELL CONDIZIONI OK @ %s | RSI=%.2f ADX=%.2f DI+=%.2f DI-=%.2f", TimeToString(time[b]), rsi[0], adx[0], diPlus[0], diMinus[0]);
    bufSell[s] = high[b] + off;
